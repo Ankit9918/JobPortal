@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignore node_modules in all subfolders
+**/node_modules/
+
+# Ignore .env files in frontend and backend
+**/.env
+
+# Ignore log files
+*.log
+
+# Ignore build output for Vite (frontend)
+frontend/dist/
+
+# Ignore production build output for backend (if any)
+backend/dist/
+
+# Ignore optional npm debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS system files
+.DS_Store
+
+# VSCode settings (optional)
+.vscode/
+
