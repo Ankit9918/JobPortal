@@ -77,5 +77,5 @@ The project supports **secure authentication**, **role-based access**, and **ima
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/your-username/job-portal.git
+git clone https://github.com/Ankit9918/JobPortal.git
 cd job-portal
